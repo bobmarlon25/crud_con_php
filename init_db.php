@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS `gallery_images` (
+`id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+`title` VARCHAR(200) NOT NULL,
+`alt_text` VARCHAR(200) DEFAULT '',
+`filename` VARCHAR(255) NOT NULL,
+`mime_type` VARCHAR(100) NOT NULL,
+`size_bytes` INT UNSIGNED NOT NULL,
+`created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+PRIMARY KEY (`id`),
+KEY `created_at_idx` (`created_at`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
